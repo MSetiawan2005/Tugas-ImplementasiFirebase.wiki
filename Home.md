@@ -2,6 +2,14 @@ Welcome to the Tugas-ImplementasiFirebase wiki! - Tugas Technical Design Documen
 
 [Link PDF Technical Design Document ](https://drive.google.com/file/d/1R-8UFbmjs8LgW50AKT2edMvPDBWTRhhJ/view?usp=sharing)
 
+# Agate - Technical Design Document
+
+Tugas Agate Technical Design Document Incremental Games
+
+## Peserta Studi Independent
+
+Muhammad Setiawan | ID AGATE : 437
+
 ## Content version history
 
 | Time       | Version   | Author            | Changes        |
