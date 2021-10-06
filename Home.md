@@ -14,3 +14,9 @@ Pada game ini akan diimplementasikan fitur-fitur berikut:
 1. Mengclick coin agar mendapatkan gold
 2. Mengupdate Resources yang dimiliki
 3. Membuka Resources baru 
+
+## Target System Requirements 
+
+Platform/OS: Android 4.1 API level 16
+RAM: 512 MB
+
