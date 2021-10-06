@@ -12,18 +12,18 @@ Welcome to the Tugas-ImplementasiFirebase wiki! - Tugas Technical Design Documen
  
 ## Table of Content
 
-* Content version history
-* Table of Content
-* Introduction
-* Technical Overview
+* [Content version history](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki)
+* [Table of Content](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki)
+* [Introduction](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Introduction)
+* [Technical Overview](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Technical-Overview)
   - Target System Requirements
   - Tools Used
   - Engines & Middleware
   - File Format
   - Technical Code
-* Technical Feature
+* [Technical Feature](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Technical-Feature)
   - Feature A
-* Technical Design
+* [Technical Design](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Technical-Design)
   - System Architecture
   - Class Diagram
   - Database Diagram
