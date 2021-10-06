@@ -1,12 +1,3 @@
-## Content version history
-| Time       | Version   | Author            | Changes        |
-| :--------- | :-------- | :-------          | :----------    |
-| 12-9-2021  | v0.0.0    | Muhammad Setiawan | Incremental Games |
-| 4-10-2021  | v0.0.1    | Muhammad Setiawan | Pembuatan : Local save |
-| 4-10-2021  | v0.0.1    | Muhammad Setiawan | Pembuatan : Cload save Firebase platfrom Android |
-                                               
-## Introduction
-
 Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ketuk, adalah game video yang gameplaynya terdiri dari pemain yang melakukan tindakan sederhana seperti mengklik layar berulang kali, Mencapai Tujuan.
 
 ## Purpose & Objective
