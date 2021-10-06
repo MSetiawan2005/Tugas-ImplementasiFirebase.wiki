@@ -19,6 +19,6 @@ Pada game ini akan diimplementasikan fitur-fitur berikut:
 
 ## Target System Requirements 
 
-- Platform/OS: Android 4.1 API level 16
+- Platform/OS: Android & PC, Minimum Android 4.1 API level 16
 - RAM: 512 MB
 
