@@ -7,9 +7,9 @@
 
 | Users      | Tool      | Use               | 
 | :--------- | :-------- | :-------          | 
-| Prog  | Java SDK  | jdk_v1.8.0 and jre_v1.8.0 |
-| Prog   | Unity   | Ver 2018.3.6f1 |
-| Prog   | Visual Studio  | VS 2019 |
+| Programming  | Java SDK  | jdk_v1.8.0 and jre_v1.8.0 |
+| Programming   | Unity   | Ver 2018.3.6f1 |
+| Programming   | Visual Studio  | VS 2019 |
 
 ## Engines & Middleware
 
