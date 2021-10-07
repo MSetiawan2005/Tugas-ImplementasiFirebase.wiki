@@ -1,6 +1,6 @@
 **Wiki**
 
-## [Home](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki)
+###  [Home](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki)
 
 ### Table of Content
 
