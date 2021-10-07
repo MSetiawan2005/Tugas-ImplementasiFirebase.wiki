@@ -2,7 +2,7 @@
 
 [Home](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki)
 
-**Technical Design Document [Incremental Games]**
+### Table of Content
 
 1. [Introduction](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Introduction)
 2. [Technical Overview](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Technical-Overview)
