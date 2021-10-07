@@ -32,7 +32,6 @@ Muhammad Setiawan | ID AGATE : 437
 * [Technical Feature](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Technical-Feature)
   - [Feature](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Technical-Feature)
 * [Technical Design](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Technical-Design)
-  - [System Architecture](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Technical-Design)
   - [Class Diagram](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Technical-Design)
   - [Database Diagram](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Technical-Design)
 * [Administrative Data](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Administrative-Data)
