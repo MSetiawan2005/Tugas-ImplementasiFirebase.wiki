@@ -9,4 +9,6 @@ Incremental games ini ditargetkan untuk pemain game casual, terutama penggemar g
 Pada game ini akan diimplementasikan fitur-fitur berikut: 
 1. Mengclick coin agar mendapatkan gold
 2. Mengupdate Resources yang dimiliki
-3. Membuka Resources baru 
+3. Membuat fitur unlock resources 
+4. Membuat Penyimpanan Local dan Cloud
+5. Membuat Fitur Auto collect
