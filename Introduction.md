@@ -1,4 +1,4 @@
-Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ketuk, adalah game video yang gameplaynya terdiri dari pemain yang melakukan tindakan sederhana seperti mengklik layar berulang kali untuk mencapai tujuan yang ingin dicapai.
+Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ketuk, adalah game video yang gameplaynya terdiri dari pemain yang melakukan tindakan sederhana seperti mengklik layar berulang kali, untuk mencapai tujuan yang ingin dicapai seperti contohnya mendapat banyak gold atau dll.
 
 ## Purpose & Objective
 
