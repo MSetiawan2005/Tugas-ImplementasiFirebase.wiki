@@ -30,7 +30,7 @@ Muhammad Setiawan | ID AGATE : 437
   - File Format
   - Technical Code
 * [Technical Feature](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Technical-Feature)
-  - Feature A
+  - Feature
 * [Technical Design](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Technical-Design)
   - System Architecture
   - Class Diagram
