@@ -35,4 +35,10 @@ Muhammad Setiawan | ID AGATE : 437
   - System Architecture
   - Class Diagram
   - Database Diagram
-                                 
+* Administrative Data
+  - Server
+  - Database
+  - Other                               
+* Reusable Codes
+  - How To Use
+* Other Notes
