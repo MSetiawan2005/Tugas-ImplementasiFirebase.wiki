@@ -24,21 +24,20 @@ Muhammad Setiawan | ID AGATE : 437
 * [Table of Content](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki)
 * [Introduction](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Introduction)
 * [Technical Overview](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Technical-Overview)
-  - Target System Requirements
-  - Tools Used
-  - Engines & Middleware
-  - File Format
-  - Technical Code
+  - [Target System Requirements](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Technical-Overview)
+  - [Tools Used](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Technical-Overview)
+  - [Engines & Middleware](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Technical-Overview)
+  - [File Format](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Technical-Overview)
+  - [Technical Code](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Technical-Overview)
 * [Technical Feature](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Technical-Feature)
-  - Feature
+  - [Feature](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Technical-Feature)
 * [Technical Design](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Technical-Design)
-  - System Architecture
-  - Class Diagram
-  - Database Diagram
-* Administrative Data
-  - Server
-  - Database
-  - Other                               
+  - [System Architecture](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Technical-Design)
+  - [Class Diagram](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Technical-Design)
+  - [Database Diagram](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Technical-Design)
+* [Administrative Data](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Administrative-Data)
+  - [Other](https://github.com/MSetiawan2005/Tugas-ImplementasiFirebase/wiki/Administrative-Data)                               
 * Reusable Codes
+  - Games Manager Module
   - How To Use
 * Other Notes
