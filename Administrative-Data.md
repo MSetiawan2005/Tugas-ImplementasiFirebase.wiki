@@ -1,8 +1,18 @@
+## Data
+
+| Item       | Value   |
+| :--------- | :-------- |
+| Product Name  | Inkremental Games   | 
+| Package Name  |com.MS1.IncrementalGames | 
+
 ## Other
 
 | Item       | Value   | Note           | 
 | :--------- | :-------- | :-------          |
-| Firebase Account  | v0.0.0    | Account yang digunakan firebase | 
-| Domain  | v0.0.1    | Domain akses firebase  | 
+| Firebase Account  |     | Account yang digunakan firebase | 
+| Domain  |   | Domain akses firebase  | 
 | Username  | Muhammad Setiawan    | Username Firebase |
 | Password  | 123456*    | Password Firebase |
+
+
+
