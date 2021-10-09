@@ -2,8 +2,10 @@
 
 | Item       | Value   |
 | :--------- | :-------- |
+| Company Name  | MS1 | 
 | Product Name  | Inkremental Games   | 
-| Package Name  |com.MS1.IncrementalGames | 
+| Package Name  |com.MS1.IncrementalGames |
+| Version  | 0.0.1   |  
 
 ## Other
 
